@@ -1,0 +1,10 @@
+Welcome to the gomega wiki!
+
+## Custom Matchers
+
+The community has created several libraries providing custom matchers for common packages or operations.
+
+* [github.com/tjarratt/gcounterfeiter](https://github.com/tjarratt/gcounterfeiter) - custom matchers for [github.com/maxbrunsfeld/counterfeiter](https://github.com/maxbrunsfeld/counterfeiter) fakes
+* [github.com/chendrix/gerrors](https://github.com/chendrix/gerrors) - custom matchers for [github.com/pkg/errors](https://github.com/pkg/errors) errors
+* [github.com/BooleanCat/gfile](https://github.com/BooleanCat/gfile) - allows you to make assertions on the contents of files
+
