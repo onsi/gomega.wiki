@@ -1,8 +1,6 @@
-Welcome to the gomega wiki!
+# Custom Matchers
 
-## Custom Matchers
-
-The community has created several libraries providing custom matchers for common packages or operations.
+The community has created several libraries providing custom matchers for common packages or operations.  To contribute a matcher to this list, please open an issue.
 
 * [github.com/tjarratt/gcounterfeiter](https://github.com/tjarratt/gcounterfeiter) - custom matchers for [github.com/maxbrunsfeld/counterfeiter](https://github.com/maxbrunsfeld/counterfeiter) fakes
 * [github.com/chendrix/gerrors](https://github.com/chendrix/gerrors) - custom matchers for [github.com/pkg/errors](https://github.com/pkg/errors) errors
