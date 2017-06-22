@@ -6,4 +6,5 @@ The community has created several libraries providing custom matchers for common
 * [github.com/chendrix/gerrors](https://github.com/chendrix/gerrors) - custom matchers for [github.com/pkg/errors](https://github.com/pkg/errors) errors
 * [github.com/BooleanCat/gfile](https://github.com/BooleanCat/gfile) - allows you to make assertions on the contents of files
 * [github.com/st3v/glager](https://github.com/st3v/glager) - matchers for lager logging
+* [https://github.com/Benjamintf1/Expanded-Unmarshalled-Matchers](https://github.com/Benjamintf1/Expanded-Unmarshalled-Matchers) - More flexible matchers for JSON and YAML that support matching unordered lists.
 
