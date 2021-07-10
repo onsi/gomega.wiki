@@ -8,3 +8,6 @@ The community has created several libraries providing custom matchers for common
 * [github.com/st3v/glager](https://github.com/st3v/glager) - matchers for lager logging
 * [github.com/Benjamintf1/Expanded-Unmarshalled-Matchers](https://github.com/Benjamintf1/Expanded-Unmarshalled-Matchers) - More flexible matchers for JSON and YAML that support matching unordered lists.
 * [github.com/mikfreedman/gcsv](https://github.com/mikfreedman/gcsv) - Match Simple CSV Schema for a string
+* [github.com/JiaYongfei/respect](https://github.com/JiaYongfei/respect) - Gomega matchers for verifying part fields' equality of a complex struct
+
+
