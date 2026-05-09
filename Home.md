@@ -10,4 +10,7 @@ The community has created several libraries providing custom matchers for common
 * [github.com/mikfreedman/gcsv](https://github.com/mikfreedman/gcsv) - Match Simple CSV Schema for a string
 * [github.com/JiaYongfei/respect](https://github.com/JiaYongfei/respect) - Gomega matchers for verifying part fields' equality of a complex struct
 * [https://github.com/itbasis/gdecimal](https://github.com/itbasis/gdecimal) - Gomega matchers that help you write effective assertions [Decimal](https://github.com/shopspring/decimal)
+* Sawchain is a Go library for K8s YAML-driven testing—powered by [Chainsaw](https://github.com/kyverno/chainsaw). Sawchain currently offers the following matchers:
+  * **[MatchYAML](https://pkg.go.dev/github.com/guidewire-oss/sawchain#Sawchain.MatchYAML)** - Checks if a K8s [client.Object](https://pkg.go.dev/sigs.k8s.io/controller-runtime/pkg/client#Object) matches YAML expectations defined in a template, including full support for Chainsaw [JMESPath](https://jmespath.site/main/) expressions, as well as multi-document matching with "match any document" semantics.
+  * **[HaveStatusCondition](https://pkg.go.dev/github.com/guidewire-oss/sawchain#Sawchain.HaveStatusCondition)** - Uses Chainsaw matching to check if a [client.Object](https://pkg.go.dev/sigs.k8s.io/controller-runtime/pkg/client#Object) has a specific status condition.
 
